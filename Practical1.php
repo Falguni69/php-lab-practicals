@@ -1,11 +1,13 @@
 <?php
-$a = 20;
-$b = 15;
+$student = true;
+$seniorCitizen = false;
 
-if ($a > $b) {
-    echo "$a is greater than $b";
+if($student || $seniorCitizen)
+{
+    echo "Eligible for Discount";
 }
-else {
-    echo "$b is greater than $a";
+else
+{
+    echo "Not Eligible";
 }
 ?>
